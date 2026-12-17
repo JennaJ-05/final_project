@@ -1,0 +1,250 @@
+/* ---------- Shared layout ---------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    margin: 0;
+    padding-bottom: 2rem;
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+.site-header,
+main,
+.page-footer {
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    padding: 1rem 1.5rem;
+    margin-top: 0.75rem;
+}
+
+.site-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: inherit;
+}
+
+.site-title:hover,
+.site-title:focus-visible {
+    text-decoration: underline;
+}
+
+.game-menu select {
+    font: inherit;
+    font-size: 1rem;
+    padding: 0.5rem 0.75rem;
+    background: #fff;
+    color: #000;
+    border: 0.125rem solid currentColor;
+    border-radius: 0.375rem;
+    max-width: 100%;
+}
+
+main {
+    margin-top: 0.75rem;
+    padding: 1.5rem 2rem 2rem;
+    overflow: hidden;
+}
+
+main h1 {
+    text-align: center;
+    margin: 0 0 1rem;
+    font-size: 2.25rem;
+    line-height: 1.2;
+}
+
+main p {
+    text-align: left;
+    max-width: 75ch;
+    margin: 0 0 1.25rem;
+}
+
+main img {
+    float: right;
+    width: 40%;
+    max-width: 28rem;
+    height: auto;
+    margin: 0 0 1rem 1.5rem;
+    border-radius: 0.5rem;
+}
+
+.page-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 2rem;
+    padding: 1rem 1.5rem;
+    margin-top: 0.75rem;
+}
+
+.page-footer p {
+    margin: 0;
+}
+
+.page-footer a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+a:focus-visible,
+select:focus-visible {
+    outline: 0.1875rem solid currentColor;
+    outline-offset: 0.2rem;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* ---------- index.html: light blues, purples, greens (Arial, black text) ---------- */
+body.home {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #e6f1fb;
+    color: #000;
+}
+
+.home .site-header {
+    background: #d9cff2;
+}
+
+.home main {
+    background: #dcf3e4;
+}
+
+.home .game-menu select {
+    border-color: #000;
+}
+
+/* ---------- deltarune.html ---------- */
+body.deltarune {
+    font-family: "Roboto Slab", serif;
+    background: #000;
+    color: #000;
+}
+
+.deltarune .site-header {
+    background: #021c40;
+    color: #7dffff;
+}
+
+.deltarune .game-menu select {
+    border-color: #7dffff;
+}
+
+.deltarune main,
+.deltarune .page-footer {
+    background: #05C7F2;
+    color: #000;
+}
+
+/* ---------- portal2.html: pale grays, whites, blues ---------- */
+body.portal2 {
+    font-family: "Barlow", sans-serif;
+    background: #e8ecf0;
+    color: #1a2733;
+}
+
+.portal2 .site-header {
+    background: #cddbe8;
+    color: #0f1d2a;
+}
+
+.portal2 .game-menu select {
+    border-color: #0f1d2a;
+}
+
+.portal2 main {
+    background: #f8fafc;
+    color: #1a2733;
+}
+
+.portal2 .page-footer {
+    background: #d6e2ee;
+    color: #0f1d2a;
+}
+
+/* ---------- samnmax.html: dark blues, light yellows, cream, dark orange ---------- */
+body.samnmax {
+    font-family: "Besley", serif;
+    background: #0e1a33;
+    color: #14213d;
+    line-height: 1.7;
+}
+
+.samnmax .site-header {
+    background: #14213d;
+    color: #ffe9a0;
+    border-bottom: 0.25rem solid #a84300;
+}
+
+.samnmax .game-menu select {
+    background: #fff6dc;
+    color: #14213d;
+    border-color: #ffe9a0;
+}
+
+.samnmax main {
+    background: #fff6dc;
+    color: #14213d;
+}
+
+.samnmax main h1 {
+    color: #14213d;
+}
+
+.samnmax .page-footer {
+    background: #a84300;
+    color: #fff6dc;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 40rem) {
+    body {
+        font-size: 1rem;
+    }
+
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+
+    .site-title {
+        font-size: 1.5rem;
+    }
+
+    main {
+        padding: 1rem;
+    }
+
+    main h1 {
+        font-size: 1.75rem;
+    }
+
+    main img {
+        width: 50%;
+        margin-left: 1rem;
+    }
+}
